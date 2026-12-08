@@ -170,6 +170,13 @@ Image-Preprocessing-Project/
 ├── image_preprocessing.ipynb
 ├── README.md
 └── data/
+
+👨‍💻 Author
+Pruthviraj Kakuste
+
+linkedin: https://www.linkedin.com/in/pruthviraj-kakuste-15799134b/
+
+Data Analytics | Python | SQL | Machine Learning | Power BI
     └── raw/
         ├── cats/
         ├── dogs/
